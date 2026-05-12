@@ -1,0 +1,18 @@
+{
+  "name": "financafacil",
+  "version": "1.0.0",
+  "description": "Sistema de priorização financeira para baixa renda",
+  "main": "index.js",
+  "scripts": {
+    "dev:backend": "cd backend && python main.py",
+    "build:css": "npx tailwindcss -i ./frontend/css/styles.scss -o ./frontend/css/styles.css --minify",
+    "watch:css": "npx tailwindcss -i ./frontend/css/styles.scss -o ./frontend/css/styles.css --watch"
+  },
+  "keywords": ["finance", "budget", "low-income"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "tailwindcss": "^3.4.0",
+    "sass": "^1.69.0"
+  }
+}
